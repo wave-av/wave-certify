@@ -9,4 +9,4 @@ CLI tool that partners run to validate their WAVE Certified hardware against the
 
 Outputs a signed certification artifact that partners attach to their product listing.
 
-See [Protocol Plane framework](https://github.com/wave-av/wave-foundation/blob/master/frameworks/protocol-plane/README.md) Hardware tier section.
+See [Protocol Plane framework](https://github.com/wave-av/wave-foundation-public/blob/main/frameworks/protocol-plane/README.md) Hardware tier section.
