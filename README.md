@@ -1,6 +1,6 @@
 # wave-certify
 
-**WAVE Certify** is a command-line tool that validates broadcast hardware against WAVE protocol-correctness batteries (NDI, Dante, SRT, MoQ) and emits a signed certification artifact for partner-product listing. It is the Hardware-layer tool of the [WAVE Protocol Plane](https://github.com/wave-av/wave-foundation/blob/master/frameworks/protocol-plane/README.md).
+**WAVE Certify** is a command-line tool that validates broadcast hardware against WAVE protocol-correctness batteries (NDI, Dante, SRT, MoQ) and emits a signed certification artifact for partner-product listing. It is the Hardware-layer tool of the [WAVE Protocol Plane](https://github.com/wave-av/wave-foundation-public/blob/main/frameworks/protocol-plane/README.md).
 
 Written in Go.
 
@@ -28,7 +28,7 @@ wave-certify version
 
 ## See also
 
-- [Protocol Plane framework](https://github.com/wave-av/wave-foundation/blob/master/frameworks/protocol-plane/README.md)
+- [Protocol Plane framework](https://github.com/wave-av/wave-foundation-public/blob/main/frameworks/protocol-plane/README.md)
 - [threat-model.md](threat-model.md) · [SECURITY.md](SECURITY.md) · [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## Links
